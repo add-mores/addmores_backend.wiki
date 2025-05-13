@@ -13,11 +13,11 @@
 - [💊 약품 추천](Medicine-Recommender)
 
 ## 🛠 개발 규칙
-- [Git Branch 규칙](git-rules/branch-rules)
-- [Pull Request 규칙](git-rules/pull-request-rules)
+- [Git Branch 규칙](branch-rules)
+- [Pull Request 규칙](pull-request-rules)
 
 ## 📘 Ground Rules
-- [팀 협업 규칙](ground-rules)
+- [팀 협업 규칙](Ground-rule)
 - [역할 분담표](Team-Roles)
 
 ---
