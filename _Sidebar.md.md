@@ -13,7 +13,7 @@
 - [💊 약품 추천](Medicine-Recommender)
 
 ## 🛠 개발 규칙
-- [Git Branch 규칙](branch-rules)
+- [Git Branch 규칙](git-rules)
 - [Pull Request 규칙](pull-request-rules)
 
 ## 📘 Ground Rules
