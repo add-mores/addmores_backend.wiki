@@ -1,5 +1,5 @@
 # Pull requests rules
-### PR 제목 규칙: [branch 이름] {간단 설명}
+### PR 제목 규칙: branch 이름 [간단 설명]
 ### PR 본문 규칙: 
 ```
 🛠 변경 파일
