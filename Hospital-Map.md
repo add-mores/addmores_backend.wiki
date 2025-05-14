@@ -44,6 +44,16 @@
 ### 예시 화면
 <img src="https://github.com/user-attachments/assets/c99d089a-c84e-4c01-86c3-8a643d3e97cf" width="700"/>
 
+## 🛠 사용 기술
+
+| 항목        | 기술                           |
+|-------------|--------------------------------|
+| 프레임워크   | Streamlit                      |
+| 지도 API    | Kakao Maps REST API            |
+| 좌표 변환   | Kakao Local API (주소 → 좌표) |
+| 데이터       | 병원 위치 데이터 (CSV, lat/lon 포함) |
+| 기타 라이브러리 | geopy, pandas, folium, streamlit-folium |
+
 ## 📎 관련 기능
 
 - [🔍 증상 기반 질병 예측](https://github.com/add-mores/backend/wiki/Symptom-Predictor)
