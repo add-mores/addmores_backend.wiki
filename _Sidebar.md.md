@@ -7,7 +7,7 @@
 - [환경 설정 가이드](Setup-Guide)
 - [실행 방법](Run-Instructions)
 
-## 🧠 기능 설명
+## 🧠 기능 설명 (streamlit)
 - [🔍 증상 분석](Symptom-Predictor)
 - [🏥 병원 지도](Hospital-Map)
 - [💊 약품 추천](Medicine-Recommender)
