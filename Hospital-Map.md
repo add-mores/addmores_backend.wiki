@@ -49,8 +49,8 @@
 | 항목        | 기술                           |
 |-------------|--------------------------------|
 | 프레임워크   | Streamlit                      |
-| 지도 API    | Kakao Maps REST API            |
-| 좌표 변환   | Kakao Local API (주소 → 좌표) |
+| 지도 API    | Streamlit-Folium            |
+| 좌표 변환   | Kakao Geocoding API (주소 → 좌표) |
 | 데이터       | 병원 위치 데이터 (CSV, lat/lon 포함) |
 | 기타 라이브러리 | geopy, pandas, folium, streamlit-folium |
 
